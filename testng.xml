@@ -1,0 +1,24 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="My Test Suite">
+
+    <test name="My Test">
+            <parameter name="username" value="PARAM_USER"/>
+            <parameter name="password" value="PARAM_PASS"/>
+            <listeners>
+                 <listener class-name="MyListener"/>
+            </listeners>
+     
+        
+
+        <classes>
+            
+            <class name="tests.LoginTest"/>
+            
+            
+             
+        </classes>
+
+    </test>
+
+</suite>
