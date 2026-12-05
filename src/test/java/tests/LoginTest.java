@@ -11,7 +11,7 @@ public class LoginTest extends BaseTest {
 
     @Test(priority = 1)
     public void loginTest() {
-
+    driver.get("https://the-internet.herokuapp.com/login");
         LoginPage loginPage = new LoginPage(driver);
 
         loginPage.enterUsername("tomsmith");
@@ -30,7 +30,7 @@ public class LoginTest extends BaseTest {
     }
     @Test(priority = 2)
       public void invalidLoginTest() {
-
+    driver.get("https://the-internet.herokuapp.com/login");
     LoginPage loginPage = new LoginPage(driver);
 
     loginPage.enterUsername("tomsmith");
@@ -50,7 +50,7 @@ public class LoginTest extends BaseTest {
 }
     @Test(priority = 3)
      public void logoutTest() {
-
+    driver.get("https://the-internet.herokuapp.com/login");
     LoginPage loginPage = new LoginPage(driver);
 
     

@@ -13,7 +13,17 @@
 
         <classes>
             
-            <class name="tests.LoginTest"/>
+            
+    <class name="tests.LoginTest"/>
+
+    <class name="tests.SauceLoginTest"/>
+    <class name="tests.SauceNegativeLoginTest"/>
+    <class name="tests.SauceProductTest"/>
+    <class name="tests.SauceCheckoutNegativeTest"/>
+    <class name="tests.SauceSortingTest"/>
+    <class name="tests.SauceRemoveCartTest"/>
+    <class name="tests.SauceLogoutTest"/>
+
             
             
              

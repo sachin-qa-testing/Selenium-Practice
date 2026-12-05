@@ -23,7 +23,7 @@ public class BaseTest {
 
         driver.manage().window().maximize();
 
-        driver.get("https://the-internet.herokuapp.com/login");
+      
         //showDateTime();
     }
 
